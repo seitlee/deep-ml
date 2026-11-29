@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:08:07.226Z",
+  "generated_at": "2026-11-29T17:28:24.265Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -158,7 +158,7 @@
       "url": "https://www.deep-ml.com/math-problems/1",
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-09-30T10:28:50.731Z",
-      "last_pushed_at": "2026-09-30T10:28:50.731Z"
+      "last_pushed_at": "2026-11-29T17:28:23.382Z"
     },
     "math:5": {
       "kind": "math",

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**27** solved · 14 problems · 0 labs · 9 math · 4 intuition
+**28** solved · 14 problems · 0 labs · 9 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-01 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-01 | [solution](intuition/average-speed-average-speed) |
+| [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-01 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-01 | [solution](intuition/how-spread-out-how-spread-out) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-01 | [solution](intuition/who-did-better-who-did-better) |
 

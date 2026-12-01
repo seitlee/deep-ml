@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:35:11.452Z",
+  "generated_at": "2026-12-01T15:40:37.141Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -331,6 +331,19 @@
       "path": "intuition/who-did-better-who-did-better",
       "first_solved_at": "2026-12-01T11:35:10.353Z",
       "last_pushed_at": "2026-12-01T11:35:10.353Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:colors-into-numbers": {
+      "kind": "intuition",
+      "id": "colors-into-numbers",
+      "title": "Colors into numbers",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/colors-into-numbers",
+      "path": "intuition/colors-into-numbers-colors-into-numbers",
+      "first_solved_at": "2026-12-01T15:40:32.990Z",
+      "last_pushed_at": "2026-12-01T15:40:32.990Z",
       "language": "python",
       "lines": 8
     }
